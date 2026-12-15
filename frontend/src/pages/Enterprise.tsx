@@ -1,0 +1,2 @@
+import { Card } from "../components/ui";
+export function Enterprise(){return <section><h1 className="text-3xl font-semibold">Workforce intelligence</h1><p className="mt-2 text-muted">Map capabilities to strategic priorities and project needs.</p><div className="mt-8 grid gap-4 md:grid-cols-3">{["Workforce skills","Critical gaps","Project staffing"].map(x=><Card key={x} className="p-5">{x}</Card>)}</div></section>}
