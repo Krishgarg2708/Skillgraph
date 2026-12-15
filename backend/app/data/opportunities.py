@@ -1,0 +1,1 @@
+OPPORTUNITIES=[{"id":"opp-001","title":"Open-source contributor","type":"project","description":"Contribute to a public project and document your work.","required_skills":["git","python"]},{"id":"opp-002","title":"Data analysis case study","type":"portfolio","description":"Build a reproducible analysis with a clear explanation.","required_skills":["python","data analysis"]}]
