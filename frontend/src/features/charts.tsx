@@ -1,0 +1,2 @@
+import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip } from "recharts";
+export function SkillsChart({data}:{data:Array<{name:string;score:number}>}){return <div className="h-64 w-full"><ResponsiveContainer width="100%" height="100%"><BarChart data={data}><XAxis dataKey="name" tick={{fontSize:11}}/><YAxis domain={[0,100]}/><Tooltip/><Bar dataKey="score" radius={[5,5,0,0]} fill="currentColor"/></BarChart></ResponsiveContainer></div>}
