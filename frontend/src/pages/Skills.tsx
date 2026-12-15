@@ -1,0 +1,3 @@
+import { useSkills } from "../hooks/queries";
+import { Card } from "../components/ui";
+export function Skills(){const q=useSkills();const data=Array.isArray(q.data)?q.data:(q.data as any)?.skills??[];return <section><h1 className="text-3xl font-semibold">My skills</h1><p className="mt-2 text-muted">Skills inferred from your evidence and assessments.</p>{q.isLoading?<p className="mt-8 text-muted">Loading skills…</p>:q.isError?<p className="mt-8 text-danger">Unable to load skills.</p>:<div className="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">{data.map((s:any)=><Card key={s.id} className="p-4"><h2 className="font-medium">{s.name}</h2><p className="mt-1 text-sm text-muted">{s.category??"Skill"}</p></Card>)}</div>}</section>}
