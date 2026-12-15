@@ -1,0 +1,1 @@
+QUESTIONS=[{"id":"python-01","prompt":"What is the result of len([1, 2, 3])?","options":["2","3","4"],"answer":"3","points":1},{"id":"sql-01","prompt":"Which SQL clause filters grouped rows?","options":["WHERE","HAVING","ORDER BY"],"answer":"HAVING","points":1}]
