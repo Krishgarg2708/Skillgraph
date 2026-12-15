@@ -1,0 +1,2 @@
+import { SkillGraphCanvas, type SkillGraphItem } from "../graph/SkillGraphCanvas";
+export function HeroGraph(){const nodes:SkillGraphItem[]=[{id:"1",label:"Python",category:"Technical",score:88,verified:true},{id:"2",label:"Data analysis",category:"Technical",score:76},{id:"3",label:"Communication",category:"Professional",score:82},{id:"4",label:"Problem solving",category:"Professional",score:91}];return <SkillGraphCanvas nodes={nodes}/>}
