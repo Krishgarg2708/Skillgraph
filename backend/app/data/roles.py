@@ -1,0 +1,1 @@
+ROLES=[{"id":"role-junior-data-analyst","title":"Junior Data Analyst","required_skills":["python","sql","data analysis","communication"]},{"id":"role-frontend-developer","title":"Frontend Developer","required_skills":["javascript","react","html","css"]},{"id":"role-backend-developer","title":"Backend Developer","required_skills":["python","api design","databases","testing"]}]
