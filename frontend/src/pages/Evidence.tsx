@@ -1,0 +1,4 @@
+import { useEvidence } from "../hooks/queries";
+import { Card } from "../components/ui";
+import { StatusBadge } from "../components/status";
+export function Evidence(){const q=useEvidence();const items=Array.isArray(q.data)?q.data:(q.data as any)?.items??[];return <section><h1 className="text-3xl font-semibold">Evidence</h1><p className="mt-2 text-muted">Projects, assessments and experiences that support your skills.</p><div className="mt-8 space-y-3">{q.isLoading?<p className="text-muted">Loading…</p>:items.map((e:any)=><Card key={e.id} className="flex flex-wrap items-center justify-between gap-4 p-4"><div><h2 className="font-medium">{e.title}</h2><p className="mt-1 text-sm text-muted">{e.source_type??"Evidence"}</p></div><StatusBadge status={e.status??"submitted"}/></Card>)}</div></section>}
