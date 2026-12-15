@@ -1,0 +1,1 @@
+{"plans":[{"id":"free","name":"Free","price":0,"currency":"USD","features":["Personal skill graph","Evidence tracking"]},{"id":"pro","name":"Pro","price":9,"currency":"USD","features":["Advanced insights","Career matching"]}],"note":"Illustrative configuration only; payments are not implemented."}
