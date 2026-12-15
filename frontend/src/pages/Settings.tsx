@@ -1,0 +1,2 @@
+import { Button,Card } from "../components/ui";
+export function Settings(){return <section><h1 className="text-3xl font-semibold">Settings</h1><Card className="mt-8 space-y-3 p-6"><h2 className="font-medium">Account</h2><p className="text-sm text-muted">Manage your local session.</p><Button variant="secondary" onClick={()=>{localStorage.removeItem("skillgraph_token");location.href="/auth"}}>Sign out</Button></Card></section>}
