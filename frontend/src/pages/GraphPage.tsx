@@ -1,0 +1,3 @@
+import { useSkills } from "../hooks/queries";
+import { SkillGraphCanvas, type SkillGraphItem } from "../graph/SkillGraphCanvas";
+export function GraphPage(){const q=useSkills();const skills=Array.isArray(q.data)?q.data:(q.data as any)?.skills??[];const nodes:SkillGraphItem[]=skills.map((s:any)=>({id:String(s.id),label:s.name,category:s.category,score:s.proficiency??s.score,verified:s.verified}));return <section><h1 className="text-3xl font-semibold">Skill graph</h1><p className="mt-2 text-muted">Explore the connections between your capabilities.</p><div className="mt-8"><SkillGraphCanvas nodes={nodes}/></div></section>}
