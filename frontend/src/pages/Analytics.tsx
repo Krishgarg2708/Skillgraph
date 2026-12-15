@@ -1,0 +1,2 @@
+import { Card } from "../components/ui";
+export function Analytics(){return <section><h1 className="text-3xl font-semibold">Analytics</h1><p className="mt-2 text-muted">Understand skill coverage and growth over time.</p><div className="mt-8 grid gap-4 md:grid-cols-3">{["Skills mapped","Evidence items","Verified capabilities"].map((x,i)=><Card key={x} className="p-5"><p className="text-sm text-muted">{x}</p><p className="mt-2 text-3xl font-semibold">{["—","—","—"][i]}</p></Card>)}</div></section>}
