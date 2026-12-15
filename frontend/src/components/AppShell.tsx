@@ -1,0 +1,4 @@
+import { NavLink, Outlet } from "react-router-dom";
+import { Logo } from "./Logo";
+const links=[{to:"/dashboard",label:"Overview"},{to:"/graph",label:"Skill graph"},{to:"/skills",label:"Skills"},{to:"/evidence",label:"Evidence"},{to:"/gaps",label:"Skill gaps"},{to:"/careers",label:"Careers"},{to:"/coach",label:"AI coach"}];
+export function AppShell(){return <div className="min-h-screen bg-bg text-ink md:flex"><aside className="w-full border-b border-line bg-surface p-5 md:min-h-screen md:w-64 md:border-b-0 md:border-r"><Logo/><nav className="mt-8 flex gap-2 overflow-x-auto md:flex-col">{links.map(x=><NavLink key={x.to} to={x.to} className={({isActive})=>`rounded-lg px-3 py-2 text-sm ${isActive?"bg-raised text-ink":"text-muted hover:bg-raised"}`}>{x.label}</NavLink>)}</nav><div className="mt-8 text-xs text-muted">SkillGraph · Evidence-backed skills</div></aside><main className="min-w-0 flex-1 p-5 md:p-8"><Outlet/></main></div>}
